@@ -26,6 +26,11 @@ New files start from `templates/note.md`, `templates/person.md`, or `templates/p
 
 When asked to sort the inbox, move each item in `inbox.md` into the right file (creating it from a template if needed), then delete the item from `inbox.md`. If an item's destination is unclear, leave it and ask.
 
+## Commands
+
+-   `/sort-inbox` — sorts `inbox.md` into the right files.
+-   `/weekly-review` — summarizes every project's status and next step, and flags projects untouched for 14 days.
+
 ## Naming rules
 
 1. **One file = one topic.** Never dump unrelated points into a single catch-all file. If it's about "Tax Policy," it lives in `tax-policy.md`, not folded into `notes.md`.
